@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Niranjan • QA Portfolio</title>
+  <meta name="description" content="Niranjan Kiran Kumar • Test & QA Analyst Portfolio" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-['Inter',sans-serif]">
+  <!-- Nav -->
+  <nav class="sticky top-0 z-50 backdrop-blur bg-neutral-900/80 border-b border-neutral-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
+      <a href="#home" class="text-sm font-semibold tracking-wide uppercase text-neutral-300 hover:text-white">Niranjan • QA</a>
+      <div class="flex gap-4">
+        <a href="#projects" class="link">Projects</a>
+        <a href="#docs" class="link">Docs</a>
+        <a href="#contact" class="link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="section">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div class="fade-up">
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+          Hi, I’m <span class="gradient-text">Niranjan Kiran Kumar</span>
+        </h1>
+        <p class="mt-3 text-lg text-neutral-300">Test & QA Analyst | D365 F&O, Web, UAT, Regression</p>
+        <p class="mt-4 text-neutral-300">Detail‑oriented QA Analyst with hands‑on experience across ERP (Microsoft Dynamics 365 F&O), web apps, and enterprise systems. I design lean test strategies, write crystal‑clear UAT scenarios, and turn defect data into decisions.</p>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="chip">Manual Testing</span>
+          <span class="chip">UAT</span>
+          <span class="chip">Regression</span>
+          <span class="chip">System Testing</span>
+          <span class="chip">ERP Testing</span>
+          <span class="chip">Azure DevOps</span>
+          <span class="chip">Jira</span>
+          <span class="chip">Playwright</span>
+        </div>
+        <div class="mt-6 flex gap-3">
+          <a href="#projects" class="btn btn-primary">View Projects →</a>
+          <a href="#docs" class="btn btn-ghost">QA Docs</a>
+        </div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="absolute inset-0 rounded-3xl bg-gradient-to-br from-fuchsia-500/20 via-cyan-500/10 to-amber-400/10 blur-2xl"></div>
+        <div class="relative card">
+          <h3 class="card-title">Quality at the intersection of People × Process × Platform</h3>
+          <ul class="mt-3 space-y-2 text-neutral-300">
+            <li>🛡️ Risk‑based testing & clear gates</li>
+            <li>🗄️ Data‑aware validation & APIs</li>
+            <li>🧩 Traceability in ADO/Jira</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <h2 class="title">Projects & Case Studies</h2>
+      <input id="filterInput" type="text" placeholder="Filter by tag or title… (e.g., UAT)" class="input" />
+    </div>
+    <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Docs -->
+  <section id="docs" class="section">
+    <h2 class="title mb-6">QA Documents (Interactive)</h2>
+    <div class="tabs">
+      <button class="tab active" data-tab="plan">Lean Test Plan</button>
+      <button class="tab" data-tab="cases">UAT Scenarios (Excerpt)</button>
+      <button class="tab" data-tab="bugs">Defect Report (Sample)</button>
+      <button class="tab" data-tab="summary">Test Summary (Sprint)</button>
+    </div>
+    <div id="tabContent" class="mt-4"></div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="section">
+    <div class="card gradient-card text-center">
+      <h3 class="text-2xl md:text-3xl font-semibold">Ready to discuss how I can improve your release quality?</h3>
+      <p class="mt-2 text-neutral-300">Available for QA Analyst / Test Analyst roles – UAT, System, Regression, and ERP testing.</p>
+      <div class="mt-6 flex justify-center gap-3">
+        <a class="btn btn-primary" href="mailto:kkniranjan.1999@gmail.com">✉️ Email Me</a>
+        <a class="btn btn-ghost" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/niranjankiran/">in LinkedIn</a>
+        <a class="btn btn-ghost" target="_blank" rel="noreferrer" href="https://github.com/kkniranjan"> GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="title">Contact</h2>
+      <p class="mt-2 text-neutral-300">Based in London, UK. Open to UK roles.</p>
+      <div class="mt-4 flex justify-center gap-6 flex-wrap">
+        <a class="link" href="mailto:kkniranjan.1999@gmail.com">kkniranjan.1999@gmail.com</a>
+        <a class="link" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/niranjankiran/">LinkedIn</a>
+        <a class="link" target="_blank" rel="noreferrer" href="https://github.com/kkniranjan">GitHub</a>
+      </div>
+      <p class="mt-6 text-sm text-neutral-500">© <span id="year"></span> Niranjan Kiran Kumar. All rights reserved.</p>
+    </div>
+  </section>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
